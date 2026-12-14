@@ -15,7 +15,7 @@
 ---
 
 ### 🧭 About Me
-- 🤝 **Open to:** AI/ML, data science, data analysis, and full-stack collaborations solving real-world problems with tangible impact.
+- 🤝 **Open to:** Building practical AI/ML, data, and full-stack solutions that solve real problems.
 - 🧠 **Focused on:** Scalable ML systems, model deployment, and cloud architectures.
 - 🌱 **Currently exploring:** Applying data science and full-stack engineering to solve everyday problems.
 - ⚡ **Fun fact:** *"Bugs? Nah, those are just creative side effects."*

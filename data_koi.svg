@@ -82,7 +82,7 @@
 
     
     <text x="420" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="2" fill="#FFE600">
-      Data · AI · Cloud
+      Data · AI · Cloud · Dev
       <animate attributeName="opacity" values="0;0;0.95;0.95;0;0" keyTimes="0;0.55;0.63;0.88;0.95;1" dur="10s" repeatCount="indefinite" />
       <animate attributeName="y" values="76;76;66;64;60;76" keyTimes="0;0.55;0.63;0.88;0.95;1" dur="10s" repeatCount="indefinite" />
     </text>
@@ -90,7 +90,6 @@
 
   
   <g filter="url(#reefGlow)">
-    
     <animateTransform attributeName="transform" type="translate" values="-110,110; 210,132; 420,125; 520,72; 340,56; 260,105; 560,122; 950,95" keyTimes="0; 0.16; 0.32; 0.46; 0.58; 0.70; 0.85; 1" dur="10s" repeatCount="indefinite" />
 
     <g>

@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 205" width="100%" height="205">
+  <defs>
+    <linearGradient id="flightBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061E2B" />
+      <stop offset="50%" stop-color="#0C1724" />
+      <stop offset="100%" stop-color="#061E2B" />
+    </linearGradient>
+
+    <linearGradient id="wingPinkGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC2D1" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#FB6F92" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FFD166" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="petalDrift" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFCCD5" />
+      <stop offset="100%" stop-color="#FFD166" />
+    </linearGradient>
+
+    <filter id="butterflyGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect x="2" y="2" width="836" height="201" rx="14" fill="url(#flightBg)" stroke="#1D5B6E" stroke-width="1.2" />
+
+  
+  <g stroke="#FF8FA3" stroke-width="0.9" stroke-dasharray="3 4" fill="none" opacity="0.34">
+    <path d="M 145 92 L 240 56 L 290 128 L 420 44 L 555 62 L 595 128 L 705 86" />
+    <path d="M 290 128 L 420 144 L 595 128" />
+    <path d="M 240 56 L 420 44 L 420 144 L 555 62" />
+  </g>
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">
+    
+    <g transform="translate(145, 92)">
+      <animateTransform attributeName="transform" type="translate" values="145,100; 145,86; 145,100" dur="6s" repeatCount="indefinite" />
+      <rect x="-36" y="-11" width="72" height="18" rx="9" fill="#0D2536" stroke="#FF8FA3" stroke-width="0.8">
+        <animate attributeName="opacity" values="0;0;0.94;0.94;0;0" keyTimes="0;0.14;0.20;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+      <text x="0" y="2" text-anchor="middle" fill="#FFD166">
+        PYTHON
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.14;0.20;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </text>
+    </g>
+
+    
+    <g transform="translate(240, 56)">
+      <animateTransform attributeName="transform" type="translate" values="240,64; 240,50; 240,64" dur="5.2s" repeatCount="indefinite" />
+      <rect x="-24" y="-11" width="48" height="18" rx="9" fill="#0D2536" stroke="#FF8FA3" stroke-width="0.8">
+        <animate attributeName="opacity" values="0;0;0.94;0.94;0;0" keyTimes="0;0.24;0.30;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+      <text x="0" y="2" text-anchor="middle" fill="#FFC2D1">
+        C++
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.24;0.30;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </text>
+    </g>
+
+    
+    <g transform="translate(290, 128)">
+      <animateTransform attributeName="transform" type="translate" values="290,136; 290,122; 290,136" dur="6.8s" repeatCount="indefinite" />
+      <rect x="-46" y="-11" width="92" height="18" rx="9" fill="#0D2536" stroke="#FFD166" stroke-width="0.8">
+        <animate attributeName="opacity" values="0;0;0.94;0.94;0;0" keyTimes="0;0.32;0.38;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+      <text x="0" y="2" text-anchor="middle" fill="#FFCCD5">
+        TYPESCRIPT
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.32;0.38;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </text>
+    </g>
+
+    
+    <g transform="translate(420, 44)">
+      <animateTransform attributeName="transform" type="translate" values="420,52; 420,38; 420,52" dur="5.8s" repeatCount="indefinite" />
+      <rect x="-34" y="-11" width="68" height="18" rx="9" fill="#0D2536" stroke="#FF8FA3" stroke-width="0.8">
+        <animate attributeName="opacity" values="0;0;0.94;0.94;0;0" keyTimes="0;0.44;0.50;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+      <text x="0" y="2" text-anchor="middle" fill="#FFD166">
+        REACT
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.44;0.50;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </text>
+    </g>
+
+    
+    <g transform="translate(420, 144)">
+      <animateTransform attributeName="transform" type="translate" values="420,152; 420,138; 420,152" dur="6.4s" repeatCount="indefinite" />
+      <rect x="-38" y="-11" width="76" height="18" rx="9" fill="#0D2536" stroke="#FF8FA3" stroke-width="0.8">
+        <animate attributeName="opacity" values="0;0;0.94;0.94;0;0" keyTimes="0;0.52;0.58;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+      <text x="0" y="2" text-anchor="middle" fill="#FFC2D1">
+        FASTAPI
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.52;0.58;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </text>
+    </g>
+
+    
+    <g transform="translate(555, 62)">
+      <animateTransform attributeName="transform" type="translate" values="555,70; 555,56; 555,70" dur="5.5s" repeatCount="indefinite" />
+      <rect x="-36" y="-11" width="72" height="18" rx="9" fill="#0D2536" stroke="#FFD166" stroke-width="0.8">
+        <animate attributeName="opacity" values="0;0;0.94;0.94;0;0" keyTimes="0;0.64;0.70;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+      <text x="0" y="2" text-anchor="middle" fill="#FFD166">
+        PANDAS
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.64;0.70;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </text>
+    </g>
+
+    
+    <g transform="translate(595, 128)">
+      <animateTransform attributeName="transform" type="translate" values="595,136; 595,122; 595,136" dur="6.2s" repeatCount="indefinite" />
+      <rect x="-34" y="-11" width="68" height="18" rx="9" fill="#0D2536" stroke="#FF8FA3" stroke-width="0.8">
+        <animate attributeName="opacity" values="0;0;0.94;0.94;0;0" keyTimes="0;0.72;0.78;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+      <text x="0" y="2" text-anchor="middle" fill="#FFCCD5">
+        NUMPY
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.72;0.78;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </text>
+    </g>
+
+    
+    <g transform="translate(705, 86)">
+      <animateTransform attributeName="transform" type="translate" values="705,94; 705,80; 705,94" dur="5.9s" repeatCount="indefinite" />
+      <rect x="-44" y="-11" width="88" height="18" rx="9" fill="#0D2536" stroke="#FF8FA3" stroke-width="0.8">
+        <animate attributeName="opacity" values="0;0;0.94;0.94;0;0" keyTimes="0;0.82;0.88;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+      <text x="0" y="2" text-anchor="middle" fill="#FFD166">
+        POWER BI
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.82;0.88;0.90;0.96;1" dur="12s" repeatCount="indefinite" />
+      </text>
+    </g>
+  </g>
+
+  
+  <g fill="url(#petalDrift)" opacity="0.8">
+    <ellipse cx="195" cy="112" rx="4.5" ry="2.2" transform="rotate(-20 195 112)">
+      <animate attributeName="cy" values="100;135;100" dur="5s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="360" cy="78" rx="4.5" ry="2.2" transform="rotate(25 360 78)">
+      <animate attributeName="cy" values="65;105;65" dur="4.6s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="510" cy="108" rx="4.5" ry="2.2" transform="rotate(-15 510 108)">
+      <animate attributeName="cy" values="95;132;95" dur="5.4s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="665" cy="64" rx="4.5" ry="2.2" transform="rotate(18 665 64)">
+      <animate attributeName="cy" values="52;88;52" dur="4.9s" repeatCount="indefinite" />
+    </ellipse>
+  </g>
+
+  
+  <g filter="url(#butterflyGlow)">
+    <animateTransform attributeName="transform" type="translate" values="-60,115; 210,76; 420,94; 630,72; 900,98" keyTimes="0; 0.25; 0.5; 0.75; 1" dur="12s" repeatCount="indefinite" />
+
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-8; -4; 5; -6; 0" keyTimes="0; 0.25; 0.5; 0.75; 1" dur="12s" repeatCount="indefinite" />
+
+      
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1 1; 0.72 1; 1 1" dur="0.7s" repeatCount="indefinite" />
+        <path d="M 0 2 C -22 -30, -56 -28, -52 -2 C -48 12, -20 12, 0 4 Z" fill="url(#wingPinkGold)" stroke="#FF8FA3" stroke-width="0.8" />
+        <path d="M 0 2 C 22 -30, 56 -28, 52 -2 C 48 12, 20 12, 0 4 Z" fill="url(#wingPinkGold)" stroke="#FF8FA3" stroke-width="0.8" />
+        <path d="M -2 5 C -18 9, -36 26, -24 35 C -12 41, -4 22, 0 7 Z" fill="url(#wingPinkGold)" stroke="#FFB3C6" stroke-width="0.7" />
+        <path d="M 2 5 C 18 9, 36 26, 24 35 C 12 41, 4 22, 0 7 Z" fill="url(#wingPinkGold)" stroke="#FFB3C6" stroke-width="0.7" />
+        <circle cx="-28" cy="-9" r="3.5" fill="#FFE5EC" opacity="0.85" />
+        <circle cx="28" cy="-9" r="3.5" fill="#FFE5EC" opacity="0.85" />
+      </g>
+
+      
+      <line x1="0" y1="-12" x2="0" y2="18" stroke="#590D22" stroke-width="2.4" stroke-linecap="round" />
+      <path d="M -1 -12 Q -10 -22 -14 -20" fill="none" stroke="#FF8FA3" stroke-width="1" stroke-linecap="round" />
+      <path d="M 1 -12 Q 10 -22 14 -20" fill="none" stroke="#FF8FA3" stroke-width="1" stroke-linecap="round" />
+    </g>
+  </g>
+
+  
+  <text x="420" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#FFD166" opacity="0.88">
+    Where analytical rigor meets creative craft.
+  </text>
+</svg>

@@ -1,5 +1,4 @@
 ![](data_koi.svg)
-![](ocean_koi_write_on_swim.svg)
 
 <h1 align="center">Hi, I'm Humaila! 👋</h1>
 <p align="center">
@@ -19,7 +18,6 @@
 - 🤝 **Open to:** AI/ML, data science, data analysis, and full-stack collaborations solving real-world problems with tangible impact.
 - 🧠 **Focused on:** Scalable ML systems, model deployment, and cloud architectures.
 - 🌱 **Currently exploring:** Applying data science and full-stack engineering to solve everyday problems.
-- 💬 **Ask me about:** Machine learning, data pipelines, analytics dashboards, or end-to-end full-stack builds.
 - ⚡ **Fun fact:** *"Bugs? Nah, those are just creative side effects."*
 
 ---
@@ -36,16 +34,6 @@
   <img src="https://img.shields.io/badge/React-061E2B?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/FastAPI-061E2B?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
 </p>
-
----
-
-### 🚀 Featured Work
-
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| **Hunarmand Hub** | AI-powered career intelligence platform with CV parsing, ATS scoring, skill-gap analysis & RAG recommendations | `Python` `FastAPI` `React` `AI/NLP` |
-| **Weatherboard PWA** | Installable Progressive Web App with live city search and multi-day weather forecasting | `React` `TypeScript` `APIs` |
-| **ETL & BI Analytics** | Automated Python/SQL data pipelines feeding interactive executive dashboards | `Python` `Pandas` `SQL` `Power BI` |
 
 ---
 

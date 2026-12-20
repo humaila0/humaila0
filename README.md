@@ -52,11 +52,6 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=humaila0&theme=darkhub&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
 </p>
----
-
-<p align="center">
-  <em>Where analytical rigor meets creative craft.</em>
-</p>
 
 <p align="center">
   <img src="butterfly_stack_flight.svg" alt="Flying Cherry Blossom Butterfly with Constellation Tech Trail" />
